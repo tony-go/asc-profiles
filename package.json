@@ -1,0 +1,37 @@
+{
+  "name": "asc-profiles",
+  "version": "0.0.0",
+  "description": "Renew Apple provisioning profiles",
+  "main": "index.js",
+  "bin": {
+    "asc-profiles": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "index.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "brittle-node test/token.test.js",
+    "format": "prettier --write .",
+    "lint": "prettier --check ."
+  },
+  "dependencies": {
+    "paparam": "^1.15.0"
+  },
+  "devDependencies": {
+    "brittle": "^4.3.0",
+    "prettier": "^3.5.3",
+    "prettier-config-holepunch": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tony-go/asc-profiles.git"
+  },
+  "author": "Tony Gorez",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/tony-go/asc-profiles/issues"
+  },
+  "homepage": "https://github.com/tony-go/asc-profiles#readme"
+}
