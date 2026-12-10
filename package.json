@@ -3,12 +3,14 @@
   "version": "0.0.0",
   "description": "Renew Apple provisioning profiles",
   "main": "index.js",
+  "types": "index.d.ts",
   "bin": {
     "asc-profiles": "bin.js"
   },
   "files": [
     "bin.js",
     "index.js",
+    "index.d.ts",
     "lib"
   ],
   "scripts": {
